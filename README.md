@@ -1,4 +1,3 @@
-
 Hi, I'm Lenee Lee-Maeba 👋
 
 I'm a Cybersecurity B.S. student at Rochester Institute of Technology (Class of 2030) focused on defensive security operations, network forensics, phishing defense, and secure software engineering.
