@@ -2,8 +2,8 @@
 
 I'm a **Cybersecurity B.S. student at Rochester Institute of Technology (Class of 2030)** focused on defensive security operations, network forensics, phishing defense, and secure software engineering.
 
-- 🌐 **Portfolio:** [leneeleem-portfolio.ai.studio](https://ai.studio)
-- 💼 **LinkedIn:** [linkedin.com/in/lenee-lee-maeba](https://linkedin.com)
+- 🌐 **Portfolio:** [leneeleem-portfolio.ai.studio](https://leneeleem-portfolio.ai.studio)
+- 💼 **LinkedIn:** [linkedin.com/in/lenee-lee-maeba](https://www.linkedin.com/in/lenee-lee-maeba/)
 - 📫 **Contact:** leneeleemaeba@gmail.com
 - 🎯 **Looking for:** Summer / Fall Cybersecurity, SOC Analyst, & Security Engineering Co-ops/Internships
 
@@ -27,5 +27,5 @@ I'm a **Cybersecurity B.S. student at Rochester Institute of Technology (Class o
 
 ### 📌 Featured Work
 
-- **[Cybersecurity Portfolio Architecture](https://ai.studio)** — Built and security-hardened a dark-mode portfolio using AI-assisted engineering workflows, strict same-origin CSP rules, and sanitized external links.
+- **[Cybersecurity Portfolio Architecture](https://leneeleem-portfolio.ai.studio)** — Built and security-hardened a dark-mode portfolio using AI-assisted engineering workflows, strict same-origin CSP rules, and sanitized external links.
 - **Wireshark Malware Traffic Investigation *(In Progress)*** — Packet capture (`PCAP`) inspection, DNS/HTTP anomaly tracing, and Indicator of Compromise (IoC) reporting.
